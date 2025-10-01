@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Simple E-commerce — 9 Products</title>
+  </head>
+  <body>
+    <header>
+      <div className="container nav">
+        <div className="brand">Helloooo</div>
+        <div className="search"><input placeholder="Search products, e.g. " /></div>
+        <div className="actions">
+          <a href="#" aria-label="Account">Account</a>
+          <a href="#" className="ml-12" aria-label="Cart">Cart (0)</a>
+        </div>
+      </div>
+    </header>
+
+    <main className="container">
+      <section className="pt-18">
+        <h1 className="mb-12">Featured Products</h1>
+        <p className="mb-18 text-muted">A simple catalog layout with 9 product cards.</p>
+      </section>
+
+      <section className="grid" aria-label="product-grid">
+        <!-- 9 product cards -->
+        <article className="card">
+          <img src="https://prd.place/600/400?text=Product+1" alt="Product 1" />
+          <div className="card-body">
+            <h3 className="title">Classic Sneakers</h3>
+            <p className="product-desc">Comfortable everyday sneakers.</p>
+            <div className="price-row">
+              <div className="price">$59</div>
+            </div>
+          </div>
+        </article>
+
+        <article className="card">
+          <img src="https://prd.place/600/400?text=Product+2" alt="Product 2" />
+          <div className="card-body">
+            <h3 className="title">Leather Wallet</h3>
+            <p className="product-desc">Slim RFID-blocking wallet.</p>
+            <div className="price-row">
+              <div className="price">$29</div>
+            </div>
+          </div>
+        </article>
+
+        <article className="card">
+          <img src="https://prd.place/600/400?text=Product+3" alt="Product 3" />
+          <div className="card-body">
+            <h3 className="title">Ceramic Mug</h3>
+            <p className="product-desc">12oz dishwasher-safe mug.</p>
+            <div className="price-row">
+              <div className="price">$12</div>
+            </div>
+          </div>
+        </article>
+
+        <article className="card">
+          <img src="https://prd.place/600/400?text=Product+4" alt="Product 4" />
+          <div className="card-body">
+            <h3 className="title">Wireless Headphones</h3>
+            <p className="product-desc">Noise-cancelling, 20h battery.</p>
+            <div className="price-row">
+              <div className="price">$89</div>
+            </div>
+          </div>
+        </article>
+
+        <article className="card">
+          <img src="https://prd.place/600/400?text=Product+5" alt="Product 5" />
+          <div className="card-body">
+            <h3 className="title">Eco Notebook</h3>
+            <p className="product-desc">Recycled paper, A5 size.</p>
+            <div className="price-row">
+              <div className="price">$8</div>
+            </div>
+          </div>
+        </article>
+
+        <article className="card">
+          <img src="https://prd.place/600/400?text=Product+6" alt="Product 6" />
+          <div className="card-body">
+            <h3 className="title">Scented Candle</h3>
+            <p className="product-desc">Vanilla & amber, 40hr burn.</p>
+            <div className="price-row">
+              <div className="price">$18</div>
+            </div>
+          </div>
+        </article>
+
+        <article className="card">
+          <img src="https://prd.place/600/400?text=Product+7" alt="Product 7" />
+          <div className="card-body">
+            <h3 className="title">Canvas Tote</h3>
+            <p className="product-desc">Durable everyday tote bag.</p>
+            <div className="price-row">
+              <div className="price">$22</div>
+            </div>
+          </div>
+        </article>
+
+        <article className="card">
+          <img src="https://prd.place/600/400?text=Product+8" alt="Product 8" />
+          <div className="card-body">
+            <h3 className="title">Smart Watch</h3>
+            <p className="product-desc">Activity tracking & notifications.</p>
+            <div className="price-row">
+              <div className="price">$129</div>
+            </div>
+          </div>
+        </article>
+
+        <article className="card">
+          <img src="https://prd.place/600/400?text=Product+9" alt="Product 9" />
+          <div className="card-body">
+            <h3 className="title">Desk Plant</h3>
+            <p className="product-desc">Low-maintenance succulent.</p>
+            <div className="price-row">
+              <div className="price">$15</div>
+              <a className="btn" href="#">Add</a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div className="container">
+        <div className="footer-text">© 2025 ShopSimple — Built for demo. · <a href="#">Privacy</a> · <a href="#">Terms</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
